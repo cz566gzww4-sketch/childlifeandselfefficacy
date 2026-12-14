@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Playful Minds: Child Life &amp; Pediatric Learning Theory</title>
+<meta name="description" content="A learning theory blog for parents, caregivers, and pediatric healthcare students.">
+<style>
+/* === STYLES === */
+:root{--bg:#FAFBF9;--ink:#1E293B;--mut:#54657A;--teal:#2A9D8F;--tealD:#1F7A6F;--blue:#60A5FA;--blueD:#2563EB;--line:#E2E8E4;--irid:linear-gradient(120deg,#2A9D8F,#60A5FA,#C4B5FD,#F9A8D4,#2A9D8F)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.brand{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;line-height:1.2;letter-spacing:-.01em}
+a{color:var(--tealD)}img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+#bar{position:fixed;top:0;left:0;right:0;height:4px;background:var(--irid);transform:scaleX(0);transform-origin:0;z-index:100}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:6px;padding:12px max(20px,calc((100% - 1100px)/2));background:rgba(250,251,249,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font-size:1.3rem;font-weight:700;text-decoration:none;color:var(--ink);margin-right:auto;display:flex;align-items:center;gap:8px}
+.brand i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,#bfe9e3 40%,#b9d4fb 70%,#e2d4ff);border:1.5px solid var(--teal)}
+nav a.l,nav button.l{font:inherit;font-size:.95rem;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;border:0;background:none;cursor:pointer;transition:background .2s}
+nav a.l:hover,nav button.l:hover,nav a.on{background:#E6F4F1}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.view{animation:fade .45s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:64px 0 48px}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:0 0 16px}
+.hero p.lead{color:var(--mut);font-size:1.15rem;max-width:34em}
+.btn{display:inline-block;font:inherit;font-weight:600;color:#fff;background:var(--tealD);border:0;border-radius:999px;padding:12px 26px;cursor:pointer;text-decoration:none;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,122,111,.28)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:#fff;color:var(--tealD);border:1.5px solid var(--teal)}
+.frame{padding:5px;border-radius:30px;background:var(--irid);background-size:300% 300%;animation:shift 9s linear infinite;cursor:pointer}
+@keyframes shift{50%{background-position:100% 50%}}
+.frame img{border-radius:26px;width:100%;height:auto;background:#fff}
+.hint{font-size:.85rem;color:var(--mut);text-align:center;margin:10px 0 0}
+section.list{padding:32px 0 72px}section.list h2{font-size:2rem;margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-top:26px}
+.card{display:flex;flex-direction:column;gap:10px;padding:26px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--c,var(--teal));border-radius:18px;text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(30,41,59,.1)}
+.card h3{font-size:1.28rem;margin:0}.card p{margin:0;color:var(--mut);font-size:.98rem;flex:1}
+.tag{align-self:flex-start;font-size:.8rem;font-weight:600;padding:3px 11px;border-radius:999px;background:#E6F4F1;color:var(--tealD)}
+.card:nth-child(even) .tag{background:#E5EFFD;color:var(--blueD)}
+.rt{font-size:.85rem;color:var(--mut)}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+.art{max-width:720px;margin:0 auto;padding:36px 20px 80px}
+.art h1{font-size:clamp(1.9rem,4vw,2.7rem);margin:14px 0 8px}.art h2{font-size:1.5rem;margin:2em 0 .4em}
+.art .meta{color:var(--mut);font-size:.92rem}.art .hook{font-size:1.2rem;color:var(--mut);font-family:Georgia,serif;font-style:italic}
+.back{display:inline-block;margin-bottom:12px;font-weight:600;text-decoration:none}
+.wg{margin:2em 0;padding:22px;background:linear-gradient(160deg,#F1F9F7,#EFF5FF);border:1px solid var(--line);border-radius:20px}
+.wg figcaption{font-weight:700;margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{font:inherit;font-size:.9rem;padding:7px 14px;border-radius:999px;border:1.5px solid var(--teal);background:#fff;color:var(--tealD);cursor:pointer;transition:background .2s}
+.tabs button[aria-pressed=true]{background:var(--tealD);color:#fff}
+.fl{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin-top:16px}
+.fl div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:.95rem;animation:fade .35s}.fl span{font-size:1.4rem;color:var(--teal)}
+.note{margin:12px 0 0;font-size:.95rem;color:var(--mut)}
+.pace{display:grid;place-items:center;height:210px;position:relative}
+.orb{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff,#bfe9e3 38%,#b9d4fb 68%,#e0d3ff);border:2px solid rgba(42,157,143,.5);transform:scale(.55)}
+.orb.run{animation:br 8s ease-in-out infinite}@keyframes br{50%{transform:scale(1)}}
+.pace p{position:absolute;bottom:0;margin:0;font-weight:600;color:var(--tealD)}
+.zpd{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center}
+.zpd circle{stroke:var(--teal);stroke-width:2;fill:#fff;fill-opacity:.4;transition:fill .3s,fill-opacity .3s}.zpd circle.hi{fill:var(--blue);fill-opacity:.35}
+.zpd text{font-size:9px;fill:var(--ink);text-anchor:middle}.zpd input{width:100%;accent-color:var(--tealD)}
+.fb{margin:3em 0 0;padding:22px;border:1px dashed var(--teal);border-radius:16px;text-align:center}
+.fb button{margin:6px 4px 0}
+.refs{margin-top:2.4em;padding-top:1.2em;border-top:1px solid var(--line);font-size:.92rem}.refs h2{font-size:1.2rem;margin-top:0}
+.refs li{margin-bottom:.6em;padding-left:1.6em;text-indent:-1.6em;list-style:none}.refs ul{padding:0}
+.ph{background:#FFF6D6;padding:0 4px;border-radius:4px}
+.about{display:grid;grid-template-columns:280px 1fr;gap:48px;padding:56px 0 80px;align-items:start}
+.portrait{padding:6px;border-radius:44% 56% 52% 48%/50% 44% 56% 50%;background:var(--irid);aspect-ratio:1}
+.portrait img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.about h1{font-size:2.4rem;margin:0 0 .2em}.about h2{font-size:1.3rem;margin:1.6em 0 .3em}
+footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;font-size:.88rem;color:var(--mut)}
+#bubbles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9999}
+.bctl{position:fixed;right:16px;bottom:16px;z-index:10000;display:flex;gap:8px}
+.bctl button{font:inherit;font-size:.8rem;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.92);color:var(--ink);cursor:pointer;box-shadow:0 4px 14px rgba(30,41,59,.12)}
+.bctl button:hover{background:#E6F4F1}
+dialog{border:0;border-radius:22px;padding:28px;width:min(640px,92vw);color:var(--ink)}dialog::backdrop{background:rgba(30,41,59,.4);backdrop-filter:blur(4px)}
+dialog h2{margin:0 0 4px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.stats div{background:#F1F9F7;border-radius:14px;padding:14px;text-align:center}.stats b{display:block;font-size:1.6rem;font-family:Georgia,serif}.stats span{font-size:.8rem;color:var(--mut)}
+table{width:100%;border-collapse:collapse;font-size:.88rem}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+@media(max-width:820px){.hero,.about{grid-template-columns:1fr;gap:28px;padding-top:36px}.portrait{max-width:240px}.fl{grid-template-columns:1fr}.fl span{transform:rotate(90deg);justify-self:center}.zpd{grid-template-columns:1fr}.stats{grid-template-columns:1fr}nav a.l,nav button.l{padding:8px 9px;font-size:.85rem}.brand span{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav aria-label="Main">
+  <a class="brand" href="#/"><i></i><span>Playful Minds</span></a>
+  <a class="l" href="#/articles" data-nav="articles">Articles</a>
+  <a class="l" href="#/about" data-nav="about">About Me</a>
+  <button class="l" id="openDash" type="button">Analytics (Demo)</button>
+</nav>
+
+<main>
+  <!-- HOME VIEW -->
+  <div class="view" id="v-home">
+    <div class="wrap">
+      <header class="hero">
+        <div>
+          <h1>Helping children learn that the hospital is a safe place to be</h1>
+          <p class="lead">Plain-language learning theory for parents, caregivers, and pediatric healthcare students: five ideas from psychology, turned into things you can say and do at a child’s bedside.</p>
+          <p><a class="btn" href="#/articles">Read the articles</a></p>
+        </div>
+        <div>
+          <div class="frame" id="heroArt" tabindex="0" aria-label="Illustration of a child life specialist blowing bubbles with a child. Hover or focus to release bubbles.">
+            <!-- ASSET PLACEHOLDER: set CONFIG.HERO_IMAGE_SRC in the script (e.g. "child-life-bubbles.gif"). An illustrated fallback shows until then. -->
+            <img id="heroImg" alt="A child life specialist sitting on the floor with a child, blowing bubbles" width="480" height="360">
+          </div>
+          <p class="hint">Hover over the picture (or tap it) to blow some bubbles, then try to pop them with your cursor.</p>
+        </div>
+      </header>
+      <section class="list" id="articles">
+        <h2 class="reveal">Latest articles</h2>
+        <p class="reveal" style="color:var(--mut);margin:0">Five learning theories, five practical ways to make care less frightening.</p>
+        <div class="grid" id="grid"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ARTICLE VIEW -->
+  <div class="view" id="v-article" hidden><article class="art" id="article"></article></div>
+
+  <!-- ABOUT VIEW -->
+  <div class="view" id="v-about" hidden>
+    <div class="wrap about">
+      <div class="portrait">
+        <!-- [INSERT_MY_PHOTO_HERE]: set CONFIG.PORTRAIT_SRC in the script (e.g. "me.jpg"). A fallback avatar shows until then. -->
+        <img id="portrait" alt="Portrait of the blog author" width="280" height="280">
+      </div>
+      <div>
+        <h1>Hi, I’m [Your Name]</h1>
+        <p style="color:var(--mut)">[Your major or program] student at [Your University]. Aspiring [child life specialist / nurse / pediatric psychologist].</p>
+        <h2>My background</h2>
+        <p>[Two or three sentences about your studies, volunteer or clinical experience, and anything that shaped your interest in working with children and families.]</p>
+        <h2>Why I chose this topic</h2>
+        <p>[Share a personal moment, such as a hospital visit, a sibling, or a class discussion, that made you curious about how children learn to cope. Connect it to your Psychology Learning Theory course.]</p>
+        <h2>Who this blog is for, and how it sounds</h2>
+        <p>Playful Minds is written for parents, caregivers, and pediatric healthcare students. The tone is warm and accessible but grounded in research: every article explains a classic learning theory, shows it in a real care setting, and ends with APA-formatted references.</p>
+        <p><a class="btn ghost" href="#/articles">Browse the articles</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>Course project for [Course name and number], [Term]. References follow APA 7th edition. Please verify each citation against your course readings.</footer>
+
+<!-- Analytics modal -->
+<dialog id="dash"><h2>Analytics dashboard (demo)</h2><p style="margin:0;color:var(--mut);font-size:.9rem">Stored only in this browser using localStorage.</p><div id="dashBody"></div>
+  <form method="dialog" style="display:flex;gap:8px;justify-content:space-between"><button type="button" class="btn ghost" id="resetStats">Reset data</button><button class="btn">Close</button></form></dialog>
+
+<!-- Bubble overlay -->
+<canvas id="bubbles" aria-hidden="true"></canvas>
+<div class="bctl"><button type="button" id="bPause">Pause bubbles</button><button type="button" id="bClear">Clear bubbles</button></div>
+
+<script>
+// === CONFIG & ASSETS ===
+const CONFIG = {
+  HERO_IMAGE_SRC: "",   // e.g. "child-life-bubbles.gif". Leave "" to use the built-in illustration.
+  PORTRAIT_SRC: ""      // e.g. "my-photo.jpg". Leave "" to use the fallback avatar.
+};
+const HERO_SVG = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#DFF3EF'/><stop offset='1' stop-color='#DCEBFF'/></linearGradient></defs><rect width='480' height='360' fill='url(#g)'/><ellipse cx='240' cy='312' rx='210' ry='34' fill='#2A9D8F' opacity='.2'/><ellipse cx='140' cy='292' rx='72' ry='20' fill='#1E293B' opacity='.85'/><rect x='100' y='160' width='80' height='124' rx='36' fill='#2A9D8F'/><circle cx='140' cy='132' r='32' fill='#F2C6A0'/><path d='M108 130a32 32 0 0 1 64 0c-14-8-40-18-64 0z' fill='#5B3A29'/><path d='M128 142q12 10 24 0' stroke='#7A4B3A' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M176 206Q226 180 262 160' stroke='#F2C6A0' stroke-width='14' stroke-linecap='round' fill='none'/><circle cx='272' cy='154' r='11' fill='none' stroke='#1E293B' stroke-width='3'/><rect x='318' y='228' width='58' height='68' rx='24' fill='#60A5FA'/><circle cx='347' cy='202' r='26' fill='#F7D3B5'/><path d='M322 198a25 25 0 0 1 50 0c-10-9-34-11-50 0z' fill='#2B2B2B'/><circle cx='338' cy='204' r='2.5' fill='#1E293B'/><circle cx='356' cy='204' r='2.5' fill='#1E293B'/><path d='M338 213q9 8 18 0' stroke='#B4533F' stroke-width='3' fill='none' stroke-linecap='round'/><g fill='#fff' fill-opacity='.4' stroke='#60A5FA' stroke-opacity='.8' stroke-width='2'><circle cx='296' cy='112' r='18'/><circle cx='330' cy='78' r='11'/><circle cx='372' cy='120' r='24'/><circle cx='260' cy='84' r='8'/><circle cx='410' cy='72' r='14'/></g></svg>`;
+const AVATAR_SVG = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><rect width='200' height='200' fill='#E6F4F1'/><circle cx='100' cy='78' r='36' fill='#2A9D8F' opacity='.55'/><path d='M30 200c0-48 32-70 70-70s70 22 70 70z' fill='#60A5FA' opacity='.6'/></svg>`;
+const svgURI = s => "data:image/svg+xml;utf8," + encodeURIComponent(s);
+
+// === ARTICLES DATA ===
+// Edit headlines, hooks, body HTML, widgets, and references here. "[[widget]]" marks where the interactive element appears.
+const ARTICLES = [
+{
+  id: "classical", tag: "Classical Conditioning", read: "6 min",
+  title: "Why the Waiting Room Feels Scary: Classical Conditioning in the Clinic",
+  hook: "A child who has never seen a needle today can still cry at a white coat. Pavlov explains why, and play can undo it.",
+  body: `<p>Picture a four-year-old who sat calmly in the waiting room last month. This visit, she grips the chair and refuses to go in. Nothing painful has happened yet. What changed is what her brain has learned to predict.</p>
+<h2>How a clinic becomes a cue</h2>
+<p>In Pavlov’s (1927) experiments, a neutral signal (a bell) repeatedly preceded food until the bell alone produced salivation. Fear can be learned the same way. When an antiseptic smell, a white coat, or a beeping monitor is paired with something painful like an injection, that once-neutral cue can trigger anxiety by itself. Watson and Rayner (1920) demonstrated learned emotional reactions in a famous and ethically troubling study, which is why modern practice focuses on prevention and repair.</p>
+[[widget]]
+<h2>Counterconditioning through play</h2>
+<p>Counterconditioning pairs a feared cue with something incompatible with fear, an idea rooted in Wolpe’s (1958) work on reciprocal inhibition. A specialist might let a child “examine” a doll with a stethoscope, blow bubbles in the exam room, or choose a song before any procedure begins. Over repeated visits the cue’s meaning can shift from “pain is coming” toward “this is where I get to play.”</p>
+<h2>What caregivers can try</h2>
+<ul><li>Visit the space before a procedure when possible.</li><li>Pair the room with something comforting every time.</li><li>Be honest about what will hurt, so a calm adult stays a trustworthy cue.</li></ul>`,
+  w: { type: "tabs", cap: "Interactive: follow the learning, step by step", items: [
+    ["Before", "Clinic smell and white coat (neutral cue)", "No fear response", "Nothing has been learned yet."],
+    ["Pairing", "Clinic smell + injection", "Pain triggers fear naturally", "The cue and the pain occur together."],
+    ["Learned fear", "Clinic smell alone", "Conditioned fear response", "The cue now predicts pain."],
+    ["Counterconditioning", "Clinic smell + play, bubbles, music", "Calm and curiosity compete with fear", "Repeated safe pairings reshape what the cue predicts."]] },
+  refs: ["Pavlov, I. P. (1927). <i>Conditioned reflexes: An investigation of the physiological activity of the cerebral cortex</i> (G. V. Anrep, Trans.). Oxford University Press.",
+    "Watson, J. B., & Rayner, R. (1920). Conditioned emotional reactions. <i>Journal of Experimental Psychology, 3</i>(1), 1–14. https://doi.org/10.1037/h0069608",
+    "Wolpe, J. (1958). <i>Psychotherapy by reciprocal inhibition</i>. Stanford University Press."]
+},
+{
+  id: "operant", tag: "Operant Conditioning", read: "7 min",
+  title: "More Than Stickers: Shaping Courage One Small Step at a Time",
+  hook: "A sticker for sitting still sounds simple. Skinner’s work shows that timing and step size matter more than the prize.",
+  body: `<p>Skinner (1938, 1953) showed that behavior is shaped by its consequences: behavior followed by something that matters to the learner becomes more likely. In a hospital, “something that matters” might be a choice, a break, or warm attention, not only a sticker.</p>
+[[widget]]
+<h2>Shaping: reinforcing approximations</h2>
+<p>Asking an anxious child to hold still for a blood draw is a giant leap. Shaping breaks it into steps: touching the tourniquet, resting the arm on a pillow, sitting in the chair. Each closer approximation is reinforced right away, then the bar rises gradually. If a step fails, the step was too big, not the child too stubborn.</p>
+<h2>Practical guidelines</h2>
+<ul><li>Reinforce right after the behavior and name it: “You took three slow breaths.”</li><li>Reinforce effort and coping, not only compliance.</li><li>Offer real choices (which arm, which bandage) as reinforcers.</li><li>Avoid punishment; it tends to add fear when a child most needs safety.</li></ul>`,
+  w: { type: "tabs", cap: "Interactive: reinforcement vs. punishment", items: [
+    ["Positive reinforcement", "Add something pleasant", "Behavior becomes more likely", "Example: after a slow breath, the child gets a high-five and picks the bandage color."],
+    ["Negative reinforcement", "Remove something unpleasant", "Behavior becomes more likely", "Example: using a “break” card pauses the room noise, so asking for breaks grows."],
+    ["Positive punishment", "Add something unpleasant", "Behavior less likely, fear may rise", "Example: scolding a wiggle adds distress. Avoid."],
+    ["Negative punishment", "Remove something pleasant", "Behavior less likely", "Example: taking away a tablet for crying removes comfort when it is needed most. Avoid."]] },
+  refs: ["Skinner, B. F. (1938). <i>The behavior of organisms: An experimental analysis</i>. Appleton-Century.",
+    "Skinner, B. F. (1953). <i>Science and human behavior</i>. Macmillan.",
+    "<span class='ph'>[Add course reading citation here]</span>"]
+},
+{
+  id: "bandura", tag: "Observational Learning", read: "5 min",
+  title: "The Teddy Bear Gets a Check-Up First",
+  hook: "Why watching a stuffed animal get a shot can lower a real child’s fear, and how Bandura’s four processes help you do it well.",
+  body: `<p>Bandura (1977) argued that people learn not only from their own consequences but by watching others. In the classic Bobo doll study (Bandura et al., 1961), children reproduced behaviors they had seen modeled. Medical play uses the same pathway to teach coping instead.</p>
+[[widget]]
+<h2>Medical play in practice</h2>
+<p>A specialist can narrate a doll’s visit: “Teddy feels pressure on his arm. He takes a big breath. Now it’s done, and he gets a hug.” The child watches a safe model move through each step, sees coping rewarded, and later gets to be the “doctor” and rehearse. Models who show manageable worry and then coping are often more useful than models who show no worry at all, because children can see how to move through it.</p>
+<p>One rule: be truthful. What the doll experiences should match what the child will really feel and see.</p>`,
+  w: { type: "tabs", cap: "Interactive: Bandura’s four processes", items: [
+    ["Attention", "Child watches the doll’s check-up", "Keep it short, vivid, and narrated", "Sit at eye level so every step is visible."],
+    ["Retention", "Child remembers the steps", "Use the same simple words each time", "“Squeeze, breathe, done” is easy to store and repeat."],
+    ["Reproduction", "Child tries the steps", "Let them be the doctor next", "Practice on the doll turns watching into doing."],
+    ["Motivation", "Child sees the model rewarded", "Show coping followed by comfort", "Teddy gets a hug after a brave breath."]] },
+  refs: ["Bandura, A. (1977). <i>Social learning theory</i>. Prentice Hall.",
+    "Bandura, A., Ross, D., & Ross, S. A. (1961). Transmission of aggression through imitation of aggressive models. <i>Journal of Abnormal and Social Psychology, 63</i>(3), 575–582. https://doi.org/10.1037/h0045925",
+    "<span class='ph'>[Add course reading citation here]</span>"]
+},
+{
+  id: "habituation", tag: "Habituation & Coping", read: "6 min",
+  title: "Bubbles, Breaths, and the Brain’s Volume Knob",
+  hook: "Fear fades when a scary-but-safe stimulus keeps showing up without harm. Here is how to turn the volume down on purpose.",
+  body: `<p>Habituation is among the most basic forms of learning: with repeated, harmless exposure, the response to a stimulus weakens (Thompson & Spencer, 1966). The beeping monitor that startles a child at minute one can become background noise by minute thirty.</p>
+<h2>Gradual exposure</h2>
+<p>Instead of presenting everything at once, specialists introduce cues in small doses: hear the pulse oximeter beep across the room, then closer, then on a doll, then on the child’s finger. Pacing matters. Exposure that is too intense or unpredictable can sensitize a child instead, so follow the child’s cues and pause when distress rises.</p>
+[[widget]]
+<h2>Why bubbles work</h2>
+<p>Blowing bubbles makes a slow, long exhale the goal of a game. Slow exhaling is a core feature of many relaxation techniques, and tracking a drifting bubble gives the eyes something to follow besides the needle. Pair it with a predictable routine, and the body collects repeated experiences of “I got worked up, and I came back down.”</p>`,
+  w: { type: "breathe", cap: "Interactive: breathe with the bubble" },
+  refs: ["Thompson, R. F., & Spencer, W. A. (1966). Habituation: A model phenomenon for the study of neuronal substrates of behavior. <i>Psychological Review, 73</i>(1), 16–43. https://doi.org/10.1037/h0022681",
+    "Wolpe, J. (1958). <i>Psychotherapy by reciprocal inhibition</i>. Stanford University Press.",
+    "<span class='ph'>[Add course reading citation here]</span>"]
+},
+{
+  id: "vygotsky", tag: "Scaffolding & Language", read: "6 min",
+  title: "“Just a Little Pinch” Isn’t Enough: Meeting Children in Their Zone",
+  hook: "Vygotsky’s zone of proximal development explains why an explanation that soothes a seven-year-old can baffle a three-year-old.",
+  body: `<p>Vygotsky (1978) described the zone of proximal development (ZPD) as the distance between what a learner can do alone and what they can do with skilled help. Hospital stays push children into tasks far beyond their usual independent range: understanding a diagnosis, tolerating procedures, coping with separation.</p>
+[[widget]]
+<h2>Scaffolding language by age</h2>
+<p>Wood, Bruner, and Ross (1976) used “scaffolding” to describe temporary, adjustable support. For a toddler, that means concrete words and a doll demonstration: “The nurse will put a sticky bandage on your finger.” For a school-age child, add the why: “The clip uses red light to measure oxygen.” For teens, invite questions and shared decisions. Avoid euphemisms such as “put to sleep” for anesthesia, which can frighten literal thinkers.</p>
+<h2>Fade the support</h2>
+<p>As confidence grows, the adult steps back: first narrating every step, then asking “What comes next?”, then letting the child lead. The goal is mastery the child owns.</p>`,
+  w: { type: "zpd", cap: "Interactive: slide the task difficulty" },
+  refs: ["Vygotsky, L. S. (1978). <i>Mind in society: The development of higher psychological processes</i> (M. Cole, V. John-Steiner, S. Scribner, & E. Souberman, Eds.). Harvard University Press.",
+    "Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. <i>Journal of Child Psychology and Psychiatry, 17</i>(2), 89–100. https://doi.org/10.1111/j.1469-7610.1976.tb00381.x",
+    "<span class='ph'>[Add course reading citation here]</span>"]
+}
+];
+const ZPD = [
+  "Inner ring: the child can do this alone, such as choosing a bandage or pointing to where it hurts. Offer it as a confidence builder.",
+  "Middle ring (the zone): the child can do this with help. Narrate, demonstrate on a doll, and breathe together. This is where learning happens.",
+  "Outer ring: not reachable yet. Complex explanations without support lead to shutdown, so break the task into smaller steps."];
+
+// === APP LOGIC ===
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const KEY = "playfulMindsStats";
+let S = { views: {}, time: {}, yes: {}, no: {} }, cur = null, t0 = 0, breathT = 0;
+try { const d = JSON.parse(localStorage.getItem(KEY)); if (d && d.views) S = d; } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const sum = o => Object.values(o).reduce((a, b) => a + b, 0);
+const fmt = ms => { const s = Math.round(ms / 1000); return Math.floor(s / 60) + "m " + (s % 60) + "s"; };
+
+// images
+const heroImg = $("#heroImg"), portrait = $("#portrait");
+heroImg.src = CONFIG.HERO_IMAGE_SRC || svgURI(HERO_SVG);
+portrait.src = CONFIG.PORTRAIT_SRC || svgURI(AVATAR_SVG);
+heroImg.onerror = () => { heroImg.onerror = null; heroImg.src = svgURI(HERO_SVG); };
+portrait.onerror = () => { portrait.onerror = null; portrait.src = svgURI(AVATAR_SVG); };
+
+// card grid
+$("#grid").innerHTML = ARTICLES.map(a => `<a class="card reveal" href="#/article/${a.id}"><span class="tag">${a.tag}</span><h3>${a.title}</h3><p>${a.hook}</p><span class="rt">${a.read} read</span></a>`).join("");
+
+// widgets
+const panel = t => `<div class="fl"><div>${t[1]}</div><span aria-hidden="true">→</span><div>${t[2]}</div></div><p class="note">${t[3]}</p>`;
+function widget(w) {
+  if (w.type === "tabs") return `<figure class="wg"><figcaption>${w.cap}</figcaption><div class="tabs">${w.items.map((t, i) => `<button type="button" data-i="${i}" aria-pressed="${i === 0}">${t[0]}</button>`).join("")}</div><div class="panel" aria-live="polite">${panel(w.items[0])}</div></figure>`;
+  if (w.type === "breathe") return `<figure class="wg"><figcaption>${w.cap}</figcaption><div class="pace"><div class="orb" id="orb"></div><p id="pt" aria-live="polite">Press start and breathe with the bubble.</p></div><button type="button" class="btn" id="bstart">Start bubble breathing</button></figure>`;
+  return `<figure class="wg"><figcaption>${w.cap}</figcaption><div class="zpd"><svg viewBox="0 0 200 200" role="img" aria-label="Three nested rings: can do alone, can do with help, not yet reachable"><circle id="r2" cx="100" cy="100" r="96"/><circle id="r1" cx="100" cy="100" r="66" class="hi"/><circle id="r0" cx="100" cy="100" r="36"/><text x="100" y="103">alone</text><text x="100" y="60">with help</text><text x="100" y="22">not yet</text></svg><div><label for="zr"><b>Task difficulty</b></label><input id="zr" type="range" min="0" max="2" value="1"><p class="note" id="zt">${ZPD[1]}</p></div></div></figure>`;
+}
+
+// article view
+function showArticle(id) {
+  const a = ARTICLES.find(x => x.id === id);
+  cur = id; t0 = Date.now(); S.views[id] = (S.views[id] || 0) + 1; save();
+  $("#article").innerHTML = `<a class="back" href="#/articles">← Back to Articles</a><br><span class="tag">${a.tag}</span><h1>${a.title}</h1><p class="hook">${a.hook}</p><p class="meta">${a.read} read</p>
+  ${a.body.replace("[[widget]]", widget(a.w))}
+  <div class="fb"><b>Was this helpful?</b><br><button type="button" class="btn ghost" data-f="yes">Yes, helpful</button><button type="button" class="btn ghost" data-f="no">Not really</button><p class="note" id="fbm"></p></div>
+  <section class="refs"><h2>References (APA Format)</h2><ul>${a.refs.map(r => `<li>${r}</li>`).join("")}</ul></section>`;
+  $$("#article h2:not(.refs h2), #article p, #article ul, #article .wg, #article .fb").forEach(e => e.classList.add("reveal"));
+  $("#v-article").hidden = false;
+}
+const endRead = () => { if (cur) { S.time[cur] = (S.time[cur] || 0) + Date.now() - t0; save(); cur = null; } };
+addEventListener("pagehide", endRead);
+
+$("#article").addEventListener("click", e => {
+  const a = ARTICLES.find(x => x.id === cur), b = e.target.closest("button");
+  if (!a || !b) return;
+  if (b.dataset.i !== undefined) {
+    $$(".tabs button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    $(".panel").innerHTML = panel(a.w.items[+b.dataset.i]);
+  } else if (b.id === "bstart") {
+    const orb = $("#orb"), on = !orb.classList.contains("run");
+    clearInterval(breathT); orb.classList.toggle("run", on);
+    b.textContent = on ? "Pause" : "Start bubble breathing";
+    if (on) { let inn = true; const set = () => { $("#pt").textContent = inn ? "Breathe in slowly… smell the flower" : "Breathe out… blow the bubble"; inn = !inn; }; set(); breathT = setInterval(set, 4000); }
+    else $("#pt").textContent = "Paused. Start whenever you’re ready.";
+  } else if (b.dataset.f) {
+    const k = b.dataset.f; S[k][cur] = (S[k][cur] || 0) + 1; save();
+    $$(".fb button").forEach(x => x.disabled = true);
+    $("#fbm").textContent = k === "yes" ? "Thank you! Glad it helped." : "Thanks for the honest feedback.";
+  }
+});
+$("#article").addEventListener("input", e => {
+  if (e.target.id !== "zr") return;
+  const v = +e.target.value;
+  [0, 1, 2].forEach(i => $("#r" + i).classList.toggle("hi", i === v));
+  $("#zt").textContent = ZPD[v];
+});
+
+// router, reveal, progress
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+const reveal = () => $$(".reveal:not(.in)").forEach(e => io.observe(e));
+function route() {
+  endRead(); clearInterval(breathT);
+  const [, v, id] = (location.hash.slice(1) || "/").split("/");
+  const go = () => {
+    $$(".view").forEach(e => e.hidden = true);
+    if (v === "article" && ARTICLES.some(a => a.id === id)) { showArticle(id); scrollTo({ top: 0, behavior: "instant" }); }
+    else if (v === "about") { $("#v-about").hidden = false; scrollTo({ top: 0, behavior: "instant" }); }
+    else { $("#v-home").hidden = false; v === "articles" ? $("#articles").scrollIntoView() : scrollTo({ top: 0, behavior: "instant" }); }
+    $$("[data-nav]").forEach(l => l.classList.toggle("on", l.dataset.nav === (v === "article" ? "articles" : v)));
+    reveal(); progress();
+  };
+  document.startViewTransition ? document.startViewTransition(go) : go();
+}
+function progress() {
+  let p = 0;
+  if (!$("#v-article").hidden) { const r = $("#article").getBoundingClientRect(), t = r.height - innerHeight; p = t > 0 ? Math.min(1, Math.max(0, -r.top / t)) : 1; }
+  $("#bar").style.transform = `scaleX(${p})`;
+}
+addEventListener("scroll", progress, { passive: true });
+addEventListener("hashchange", route);
+
+// analytics dashboard
+function dash() {
+  if (cur) { S.time[cur] = (S.time[cur] || 0) + Date.now() - t0; t0 = Date.now(); save(); }
+  const tv = sum(S.views), y = sum(S.yes), n = sum(S.no);
+  $("#dashBody").innerHTML = `<div class="stats"><div><b>${tv}</b><span>Article views</span></div><div><b>${tv ? fmt(sum(S.time) / tv) : "0m 0s"}</b><span>Avg. time on page</span></div><div><b>${y + n ? Math.round(y / (y + n) * 100) + "%" : "–"}</b><span>Found helpful</span></div></div>
+  <div style="overflow-x:auto"><table><tr><th>Article</th><th>Views</th><th>Avg. time</th><th>Helpful</th></tr>${ARTICLES.map(a => { const v = S.views[a.id] || 0; return `<tr><td>${a.tag}</td><td>${v}</td><td>${v ? fmt((S.time[a.id] || 0) / v) : "–"}</td><td>${S.yes[a.id] || 0} yes / ${S.no[a.id] || 0} no</td></tr>`; }).join("")}</table></div><br>`;
+  $("#dash").showModal();
+}
+$("#openDash").onclick = dash;
+$("#resetStats").onclick = () => { S = { views: {}, time: {}, yes: {}, no: {} }; save(); dash(); };
+$("#dash").addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+
+// === BUBBLE PHYSICS ENGINE ===
+const cv = $("#bubbles"), cx = cv.getContext("2d");
+const MAX = matchMedia("(prefers-reduced-motion: reduce)").matches ? 18 : 55;
+let W, H, B = [], mouse = { x: -999, y: -999 }, paused = false, spawnT = 0, raf = 0;
+function size() { const d = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); }
+size(); addEventListener("resize", size);
+addEventListener("pointermove", e => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+document.documentElement.addEventListener("pointerleave", () => { mouse.x = mouse.y = -999; });
+const kick = () => { if (!raf && !paused) raf = requestAnimationFrame(tick); };
+function spawn() {
+  if (paused || B.length >= MAX) return;
+  const r = heroImg.getBoundingClientRect();
+  B.push({ x: r.left + r.width * (.52 + Math.random() * .2), y: r.top + r.height * (.3 + Math.random() * .15), r: 9 + Math.random() * 32, vx: Math.random() * 1.4 - .4, vy: -.5 - Math.random() * .8, ph: Math.random() * 6.28, hue: Math.random() * 360, age: 0, life: 700 + Math.random() * 900 });
+  kick();
+}
+function draw(b) {
+  const a = Math.min(1, b.age / 20) * Math.min(1, (b.life - b.age) / 40), { x, y, r, hue } = b;
+  cx.globalAlpha = a;
+  const g = cx.createRadialGradient(x - r * .3, y - r * .3, r * .1, x, y, r);
+  g.addColorStop(0, "rgba(255,255,255,.06)");
+  g.addColorStop(.7, `hsla(${hue},85%,80%,.1)`);
+  g.addColorStop(.92, `hsla(${hue + 60},90%,76%,.35)`);
+  g.addColorStop(1, `hsla(${hue + 180},90%,80%,.6)`);
+  cx.beginPath(); cx.arc(x, y, r, 0, 6.283); cx.fillStyle = g; cx.fill();
+  cx.strokeStyle = "rgba(255,255,255,.55)"; cx.lineWidth = 1; cx.stroke();
+  cx.beginPath(); cx.ellipse(x - r * .38, y - r * .42, r * .24, r * .12, -.7, 0, 6.283); cx.fillStyle = "rgba(255,255,255,.9)"; cx.fill();
+  cx.beginPath(); cx.arc(x + r * .42, y + r * .45, r * .07, 0, 6.283); cx.fillStyle = "rgba(255,255,255,.6)"; cx.fill();
+  cx.globalAlpha = 1;
+}
+function tick() {
+  raf = 0; if (paused) return;
+  cx.clearRect(0, 0, W, H);
+  for (const b of B) {
+    b.age++; b.ph += .03;
+    b.vy -= .008; b.vx += Math.sin(b.ph) * .02;            // buoyancy + sine drift
+    const dx = b.x - mouse.x, dy = b.y - mouse.y, d = Math.hypot(dx, dy), R = b.r + 120;
+    if (d < R && d > .1) {                                  // repulsion + swirl
+      const f = Math.pow(1 - d / R, 2) * 1.4;
+      b.vx += (dx / d) * f - (dy / d) * f * .5;
+      b.vy += (dy / d) * f + (dx / d) * f * .5;
+    }
+    if (b.x < b.r) b.vx += .08; if (b.x > W - b.r) b.vx -= .08;
+    b.vx *= .985; b.vy *= .985; b.x += b.vx; b.y += b.vy;
+    draw(b);
+  }
+  B = B.filter(b => b.age < b.life && b.y > -b.r * 2);
+  if (B.length) raf = requestAnimationFrame(tick); else cx.clearRect(0, 0, W, H);
+}
+const heroArt = $("#heroArt");
+const startBubbles = () => { if (spawnT) return; for (let i = 0; i < 5; i++) spawn(); spawnT = setInterval(spawn, 130); };
+const stopBubbles = () => { clearInterval(spawnT); spawnT = 0; };
+heroArt.addEventListener("pointerenter", startBubbles); heroArt.addEventListener("pointerleave", stopBubbles);
+heroArt.addEventListener("focus", startBubbles); heroArt.addEventListener("blur", stopBubbles);
+$("#bClear").onclick = () => { B = []; cx.clearRect(0, 0, W, H); };
+$("#bPause").onclick = e => { paused = !paused; e.target.textContent = paused ? "Resume bubbles" : "Pause bubbles"; kick(); };
+
+route();
+</script>
+</body>
+</html>
